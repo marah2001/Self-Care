@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'ÉCLAT | عالم الأنوثة والجمال</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body class="dark-mode">
+
+    <nav class="navbar">
+        <div class="logo">L'ÉCLAT</div>
+        <ul class="nav-links">
+            <li data-key="nav-home"><a href="#home">الرئيسية</a></li>
+            <li data-key="nav-cats"><a href="#categories">الأقسام</a></li>
+            <li data-key="nav-community"><a href="#community">المجتمع</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="theme-toggle" class="control-btn" title="تبديل النمط">🌙</button>
+            <button id="lang-toggle" class="control-btn">EN</button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-content-wrapper">
+            <span class="luxury-label" data-key="hero-label">نادي السيدات الراقي</span>
+            <h1 class="main-title" data-key="hero-title">استثماري في جمالكِ الذاتي</h1>
+            <div class="divider"></div>
+            <p class="hero-subtitle" data-key="hero-desc">دليلكِ الشامل للعناية بالشعر، البشرة، وتطوير الشخصية بلمسة من الفخامة.</p>
+            <button class="btn-modern" data-key="hero-btn" onclick="document.getElementById('categories').scrollIntoView()">اكتشفي الأسرار</button>
+        </div>
+    </header>
+
+    <section id="categories" class="container">
+        <h2 class="section-title" data-key="sec-title">موسوعة العناية</h2>
+        <div class="category-grid">
+            <div class="cat-card">
+                <div class="cat-icon">✨</div>
+                <h3 data-key="cat-1-t">تطوير الذات</h3>
+                <p data-key="cat-1-d">نصائح لتعزيز الثقة وبناء شخصية ملهمة.</p>
+                <button class="save-btn">❤️ Save</button>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🌿</div>
+                <h3 data-key="cat-2-t">العناية بالبشرة</h3>
+                <p data-key="cat-2-d">روتين يومي لبشرة زجاجية ونضرة دائماً.</p>
+                <button class="save-btn">❤️ Save</button>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🌸</div>
+                <h3 data-key="cat-3-t">العناية بالشعر</h3>
+                <p data-key="cat-3-d">أسرار الكثافة واللمعان من الطبيعة.</p>
+                <button class="save-btn">❤️ Save</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p data-key="footer-text">© 2025 L'ÉCLAT - لكل امرأة تقدر قيمتها</p>
+    </footer>
+
+    <script src="../scripts/script.js"></script>
+</body>
+</html>
